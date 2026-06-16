@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local tool configuration
+.claude/
+CLAUDE.md
+
+# Datasets and generated artifacts
+datasets/
+outputs/
+logs/
+runs/
+checkpoints/
+
+# Model/checkpoint files
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Evaluation outputs
+eval_results*.json
+*_raw.jsonl
+
+# Environment and system files
+.env
+.venv/
+venv/
+env/
+.DS_Store
